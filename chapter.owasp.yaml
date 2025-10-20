@@ -1,0 +1,25 @@
+leaders:
+  - name: Suvam Debnath
+    email: suvam.debnath@owasp.org
+  - name: Rashideo Benvansh
+    email: rashideo.benvansh@owasp.org
+  - name: Rohan Gupta
+    email: rohan.gupta@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Maharashtra
+  city: Kalyan
+  latitude: 19.2396742
+  longitude: 73.1366482
+meetup_group: owasp-kalyan
+name: OWASP Kalyan
+repositories:
+  - name: www-chapter-kalyan
+    url: https://github.com/OWASP/www-chapter-kalyan
+    description: OWASP Foundation Web Repository
+tags:
+  - application-security
+  - cybersecurity
+  - custom-tag-1
+website: https://owasp.org/www-chapter-kalyan
